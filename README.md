@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-FFC46B?labelColor=0B1020" alt="Licence: MIT"></a>
-  <img src="https://img.shields.io/badge/for-Claude_Code-FFC46B?labelColor=0B1020" alt="For Claude Code">
+  <img src="https://img.shields.io/badge/for-Claude_Code_·_Codex_·_Cursor-FFC46B?labelColor=0B1020" alt="For Claude Code, Codex and Cursor">
   <img src="https://img.shields.io/badge/works_on-any_software_project-FFC46B?labelColor=0B1020" alt="Works on any software project">
 </p>
 
@@ -12,11 +12,10 @@
 
 The password reset nobody mentioned. The AI key with no spending limit. The backup that does not exist. You find out when a user does.
 
-Never Asked is a skill for Claude Code. It reads your whole project, works out what is missing, broken or undecided, and asks you about it, worst first. You tap an answer. It does the work, then tells you what to do next.
+Never Asked is a skill for Claude Code, Codex and Cursor. It reads your whole project, works out what is missing, broken or undecided, and asks you about it, worst first. You tap an answer. It does the work, then tells you what to do next.
 
-```
-/plugin marketplace add Aayushorbit/never-asked
-/plugin install never-asked@never-asked
+```bash
+npx skills add Aayushorbit/never-asked -g -a claude-code -a codex -a cursor
 ```
 
 Then open your project and ask: **What am I missing in this project?**
@@ -64,35 +63,95 @@ It raises three kinds of finding:
 
 ## Install
 
-In Claude Code, type these two lines:
+**All three at once.** Needs [Node.js](https://nodejs.org). Run this in a terminal:
 
+```bash
+npx skills add Aayushorbit/never-asked -g -a claude-code -a codex -a cursor
 ```
-/plugin marketplace add Aayushorbit/never-asked
-/plugin install never-asked@never-asked
-```
+
+**Or just one:**
+
+| Tool | Install | Start it with |
+|---|---|---|
+| **Claude Code** | `/plugin marketplace add Aayushorbit/never-asked`<br>then `/plugin install never-asked@never-asked` | Ask in plain words |
+| **Codex** | `npx skills add Aayushorbit/never-asked -g -a codex` | Ask in plain words, or `$never-asked` |
+| **Cursor** | `npx skills add Aayushorbit/never-asked -g -a cursor` | Ask in plain words, or `/never-asked` |
+
+If it does not appear, restart the tool. If Cursor's terminal version does not list `/never-asked`, ask in plain words, or copy the folder to `~/.cursor/skills` as shown below.
 
 <details>
-<summary>Or copy the folder yourself</summary>
+<summary><b>Install by hand, without Node.js</b></summary>
+
+<br>
+
+Copy the `skills/never-asked` folder to the place your tool reads:
+
+| Tool | For all your projects | For one project |
+|---|---|---|
+| Claude Code | `~/.claude/skills/never-asked` | `.claude/skills/never-asked` |
+| Codex | `~/.agents/skills/never-asked` | `.agents/skills/never-asked` |
+| Cursor | `~/.cursor/skills/never-asked` | `.cursor/skills/never-asked` |
+
+For example, on Mac or Linux, for Codex:
 
 ```bash
 git clone https://github.com/Aayushorbit/never-asked
-mkdir -p ~/.claude/skills
-cp -r never-asked/skills/never-asked ~/.claude/skills/
+mkdir -p ~/.agents/skills
+cp -r never-asked/skills/never-asked ~/.agents/skills/
 ```
 
 </details>
 
 ## Use
 
-Open your project in Claude Code and ask:
+Open your project and ask, in any of the three:
 
 ```
 What am I missing in this project?
 ```
 
-These work too: "Is this ready to launch?", "What did I forget to ask for?" and "Rate my project."
+It asks who uses the project and how deep to go, then starts. You can stop after any round, and your answers are saved. If your tool has no tap-to-answer questions, it numbers the choices and you reply with a number.
 
-It asks who uses the project and how deep to go, then starts. You can stop after any round, and your answers are saved.
+### Templates to copy
+
+**Before a launch**
+
+```
+Use never-asked. We launch on [date] to [who]. Do a full inspection.
+Go through everything that must exist before strangers use it, line by line.
+```
+
+**Before taking payments**
+
+```
+Use never-asked. We are about to charge [amount] through [payment provider].
+Check everything that must be true before this project takes money.
+```
+
+**Code you did not write**
+
+```
+Use never-asked. I did not write this code and do not fully understand it.
+Map it for me first, then ask me what matters most.
+```
+
+**Quick check**
+
+```
+Use never-asked. Quick check only: the eight worst findings. Fix nothing yet.
+```
+
+**One area**
+
+```
+Use never-asked. Inspect only [security / money / screens / wording / speed].
+```
+
+**After more work**
+
+```
+Use never-asked again. Look at what changed since last time, and what is still open.
+```
 
 **Works on** websites, phone apps, desktop programs, games, APIs, libraries, scripts, extensions, AI agents, devices and infrastructure.
 
@@ -169,7 +228,7 @@ Everything goes in a `.never-asked/` folder:
 4. **It is not always right.** If a finding looks wrong, say so and it will show you the lines.
 
 > [!NOTE]
-> A full inspection reads a lot of code, so a big project uses a fair amount of your Claude allowance. Choose the quick check to use less.
+> A full inspection reads a lot of code, so a big project uses a fair amount of your AI allowance. Choose the quick check to use less.
 
 ## Found something you never asked?
 
