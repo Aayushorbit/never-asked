@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/Aayushorbit/never-asked/actions/workflows/check.yml"><img src="https://github.com/Aayushorbit/never-asked/actions/workflows/check.yml/badge.svg" alt="Check"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-FFC46B?labelColor=0B1020" alt="Licence: MIT"></a>
-  <img src="https://img.shields.io/badge/for-Claude_Code_·_Codex_·_Cursor-FFC46B?labelColor=0B1020" alt="For Claude Code, Codex and Cursor">
+  <img src="https://img.shields.io/badge/for-Claude_Code_·_Codex_·_Cursor_·_Antigravity-FFC46B?labelColor=0B1020" alt="For Claude Code, Codex, Cursor and Antigravity">
   <img src="https://img.shields.io/badge/works_on-any_software_project-FFC46B?labelColor=0B1020" alt="Works on any software project">
 </p>
 
@@ -13,10 +13,10 @@
 
 The password reset nobody mentioned. The AI key with no spending limit. The backup that does not exist. You find out when a user does.
 
-Never Asked is a skill for Claude Code, Codex and Cursor. It reads your whole project, works out what is missing, broken or undecided, and asks you about it, worst first. You tap an answer. It does the work, then tells you what to do next.
+Never Asked is a skill for Claude Code, Codex, Cursor and Google Antigravity. It reads your whole project, works out what is missing, broken or undecided, and asks you about it, worst first. You tap an answer. It does the work, then tells you what to do next.
 
 ```bash
-npx skills add Aayushorbit/never-asked -g -a claude-code -a codex -a cursor
+npx skills add Aayushorbit/never-asked -g -a claude-code -a codex -a cursor -a antigravity
 ```
 
 Then open your project and ask: **What am I missing in this project?**
@@ -66,10 +66,10 @@ It raises three kinds of finding:
 
 ## Install
 
-**All three at once.** Needs [Node.js](https://nodejs.org). Run this in a terminal:
+**All four at once.** Needs [Node.js](https://nodejs.org). Run this in a terminal:
 
 ```bash
-npx skills add Aayushorbit/never-asked -g -a claude-code -a codex -a cursor
+npx skills add Aayushorbit/never-asked -g -a claude-code -a codex -a cursor -a antigravity
 ```
 
 **Or just one:**
@@ -79,6 +79,7 @@ npx skills add Aayushorbit/never-asked -g -a claude-code -a codex -a cursor
 | **Claude Code** | `/plugin marketplace add Aayushorbit/never-asked`<br>then `/plugin install never-asked@never-asked` | Ask in plain words |
 | **Codex** | `npx skills add Aayushorbit/never-asked -g -a codex` | Ask in plain words, or `$never-asked` |
 | **Cursor** | `npx skills add Aayushorbit/never-asked -g -a cursor` | Ask in plain words, or `/never-asked` |
+| **Antigravity** | `npx skills add Aayushorbit/never-asked -g -a antigravity` | Ask in plain words, or `/never-asked` |
 
 If it does not appear, restart the tool. If Cursor's terminal version does not list `/never-asked`, ask in plain words, or copy the folder to `~/.cursor/skills` as shown below.
 
@@ -94,6 +95,7 @@ Copy the `skills/never-asked` folder to the place your tool reads:
 | Claude Code | `~/.claude/skills/never-asked` | `.claude/skills/never-asked` |
 | Codex | `~/.agents/skills/never-asked` | `.agents/skills/never-asked` |
 | Cursor | `~/.cursor/skills/never-asked` | `.cursor/skills/never-asked` |
+| Antigravity | `~/.gemini/config/skills/never-asked` | `.agents/skills/never-asked` |
 
 For example, on Mac or Linux, for Codex:
 
@@ -107,7 +109,7 @@ cp -r never-asked/skills/never-asked ~/.agents/skills/
 
 ## Use
 
-Open your project and ask, in any of the three:
+Open your project and ask, in any of them:
 
 ```
 What am I missing in this project?
