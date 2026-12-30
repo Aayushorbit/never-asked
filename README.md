@@ -267,3 +267,5 @@ This table is a summary. The [LICENSE](LICENSE) file is what counts.
 **Giving credit.** If you share or build on this, please also add a line people can see:
 
 > Based on [Never Asked](https://github.com/Aayushorbit/never-asked) by Aayushorbit (MIT)
+
+<p align="center"><br><img src="assets/logo.svg" alt="Never Asked logo: a question mark whose dot is an empty checkbox" width="72"></p>
