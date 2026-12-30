@@ -1,13 +1,13 @@
 <p><a href="../README.md">← Never Asked</a></p>
 
-# Example: a practice app
+# Example: worked by hand
 
 **26 findings. 7 of them were never built. Rating: 3 out of 10.**
 
 [The picture](#1-the-picture) · [Everything found](#2-everything-found) · [The questions](#3-the-questions) · [Thrown out](#4-what-the-doubt-pass-threw-out) · [The report](#5-the-report) · [A request](#6-a-request-it-wrote-for-later)
 
 > [!NOTE]
-> The steps were followed by hand while the skill was being written. The code was read but not run or changed. The shakiest claims were checked with small stand-in scripts and harmless input.
+> This one was worked out by hand while the skill was being written, to show what it finds when an app has real users. For what the skill wrote by itself, see [a real run, unedited](real-run.md). The steps were followed one by one. The code was read but not run or changed. The shakiest claims were checked with small stand-in scripts and harmless input.
 
 This is what the skill's steps produce on [we45/Vulnerable-Flask-App](https://github.com/we45/Vulnerable-Flask-App) (commit `b6a4f97`), a small customer-records app made insecure on purpose for training.
 

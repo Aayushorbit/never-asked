@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Aayushorbit/never-asked/actions/workflows/check.yml"><img src="https://github.com/Aayushorbit/never-asked/actions/workflows/check.yml/badge.svg" alt="Check"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-FFC46B?labelColor=0B1020" alt="Licence: MIT"></a>
   <img src="https://img.shields.io/badge/for-Claude_Code_·_Codex_·_Cursor-FFC46B?labelColor=0B1020" alt="For Claude Code, Codex and Cursor">
   <img src="https://img.shields.io/badge/works_on-any_software_project-FFC46B?labelColor=0B1020" alt="Works on any software project">
@@ -26,17 +27,19 @@ Then open your project and ask: **What am I missing in this project?**
 
 ## What it finds
 
-We followed its steps on one small training app, made insecure on purpose. Apart from the usual holes, they turned up things a line-by-line review walks past:
+**Its first real run did something nobody planned.** We pointed it at a small training app full of security holes. It noticed the holes were there on purpose, left them alone, and asked what a training app needs. It found:
 
-1. **Sign-up had never worked.** Each line looked fine. Only following it from the form to the database showed it.
+1. **The security scan could never start.** It asked for a build machine that no longer exists.
 
-2. **Every update wiped the customers.** The database lived inside the app.
+2. **If it did start, it could never fail.** It passed whatever it found.
 
-3. **Two people could not have the same password.** One wrong word in a table.
+3. **Nobody had listed the holes,** so nobody could tell what the scan missed.
 
-4. **50 security fixes were waiting** in branches nobody had merged, the first from 2021.
+4. **Registering had never worked,** and fixing the obvious fault would not have been enough.
 
-That was 4 of 26 findings, and 7 of the 26 were things nobody had ever built. [Read the full example](examples/practice-app.md).
+15 findings, 5 of them things nobody had ever built, in under 3 minutes. **[Read the whole run, unedited](examples/real-run.md).**
+
+Treat the same app as one with real customers and the answer changes: every update wipes their data. [See that version, worked by hand](examples/practice-app.md).
 
 ## What it asks
 
@@ -199,7 +202,7 @@ Every run ends with one page: what you have, what you were missing, what was don
 >
 > **Shall I start with step 1?**
 
-The rating follows [fixed rules](skills/never-asked/SKILL.md#the-rating), so the same findings always give the same number. See the [full example](examples/practice-app.md).
+The rating follows [fixed rules](skills/never-asked/SKILL.md#the-rating), so the same findings always give the same number. See [a real report](examples/real-run.md#it-finished).
 
 <details>
 <summary><b>What it saves in your project</b></summary>
@@ -228,7 +231,7 @@ Everything goes in a `.never-asked/` folder:
 4. **It is not always right.** If a finding looks wrong, say so and it will show you the lines.
 
 > [!NOTE]
-> A full inspection reads a lot of code, so a big project uses a fair amount of your AI allowance. Choose the quick check to use less.
+> A full inspection reads a lot of code. A 340-line app cost less than $3 at API prices, and a big project costs more. Choose the quick check to use less.
 
 ## Found something you never asked?
 
@@ -236,13 +239,18 @@ Star the repo, so the next person finds it before their users do. And tell us wh
 
 ## Contributing
 
-False alarms and missed problems are the most useful reports. [Open an issue](https://github.com/Aayushorbit/never-asked/issues) with the question it asked, or the one it should have asked. Leave out secrets and private code.
+False alarms and missed questions are the most useful reports. You do not need to write code.
+
+- [Report a false alarm](https://github.com/Aayushorbit/never-asked/issues/new?template=1-false-alarm.yml)
+- [Tell us what it missed](https://github.com/Aayushorbit/never-asked/issues/new?template=2-missed.yml)
+- [Suggest a change](CONTRIBUTING.md)
+- [Read how it stays safe](SECURITY.md)
 
 ## Credits
 
 Created by [Aayushorbit](https://github.com/Aayushorbit).
 
-The example uses [Vulnerable-Flask-App](https://github.com/we45/Vulnerable-Flask-App) by we45, a training app. None of its code is included here. The surveys, articles and incidents behind the design are in [the research notes](docs/research.md).
+The examples use [Vulnerable-Flask-App](https://github.com/we45/Vulnerable-Flask-App) by we45, a training app. None of its code is included here. The surveys, articles and incidents behind the design are in [the research notes](docs/research.md).
 
 ## Licence
 
