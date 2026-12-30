@@ -1,0 +1,32 @@
+name: It missed something
+description: It should have asked about this, and did not.
+title: "Missed: "
+labels: ["missed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is how the skill gets better.
+        **Leave out secrets, private code and any security hole that is still open.**
+  - type: textarea
+    id: missed
+    attributes:
+      label: What should it have asked?
+    validations: { required: true }
+  - type: textarea
+    id: harm
+    attributes:
+      label: What happened, or could happen, because nobody asked?
+    validations: { required: true }
+  - type: input
+    id: kind
+    attributes:
+      label: What kind of project?
+      placeholder: Online shop in Next.js with Stripe
+    validations: { required: true }
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which tool?
+      options: [Claude Code, Codex, Cursor, Another tool]
+    validations: { required: true }
