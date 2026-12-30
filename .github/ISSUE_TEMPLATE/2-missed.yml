@@ -28,5 +28,5 @@ body:
     id: tool
     attributes:
       label: Which tool?
-      options: [Claude Code, Codex, Cursor, Another tool]
+      options: [Claude Code, Codex, Cursor, Antigravity, Another tool]
     validations: { required: true }
