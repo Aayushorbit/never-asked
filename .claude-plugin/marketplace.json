@@ -1,0 +1,14 @@
+{
+  "name": "never-asked",
+  "description": "Skills that ask the questions you never thought to ask.",
+  "owner": { "name": "Aayushorbit" },
+  "plugins": [
+    {
+      "name": "never-asked",
+      "description": "Finds what is missing, broken or undecided in any software project, asks short questions, and reports what to do now.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/never-asked"]
+    }
+  ]
+}
